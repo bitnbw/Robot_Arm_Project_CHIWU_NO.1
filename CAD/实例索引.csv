@@ -1,0 +1,405 @@
+﻿编号,新版ID,刚体组,名称,源配置,实体体积mm3,面片数
+1,411,4,cross recessed pan head screws gb-3,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+2,422,4,cross recessed pan head screws gb-10,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+3,419,4,cross recessed pan head screws gb-4,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+4,416,4,cross recessed pan head screws gb-2,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+5,420,4,cross recessed pan head screws gb-5,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+6,418,4,cross recessed pan head screws gb-6,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+7,421,4,cross recessed pan head screws gb-9,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+8,415,2,hexagon socket head cap screws gb-15,GB_FASTENER_SCREWS_HSHCS M4X12-N,285.720369,1338
+9,414,1,轴承座J2-2,默认,33765.6022,1886
+10,409,1,deep groove ball bearings gb-2,Rolling bearings 16005 GB 276-94,7702.61906,27702
+11,410,2,hexagon socket head cap screws gb-14,GB_FASTENER_SCREWS_HSHCS M4X12-N,285.720369,1338
+12,412,2,hexagon socket head cap screws gb-13,GB_FASTENER_SCREWS_HSHCS M4X12-N,285.720369,1338
+13,408,2,hexagon socket head cap screws gb-3,GB_FASTENER_SCREWS_HSHCS M4X25-N,449.083187,1056
+14,413,2,hexagon socket head cap screws gb-4,GB_FASTENER_SCREWS_HSHCS M4X25-N,449.083187,1056
+15,417,2,hexagon socket head cap screws gb-5,GB_FASTENER_SCREWS_HSHCS M4X25-N,449.083187,1056
+17,333,5,手腕组成-1/cross recessed pan head screws gb-8,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+18,328,5,手腕组成-1/cross recessed pan head screws gb-12,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+19,330,5,手腕组成-1/cross recessed pan head screws gb-11,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+20,337,5,手腕组成-1/cross recessed pan head screws gb-13,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+21,329,5,手腕组成-1/cross recessed pan head screws gb-7,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+22,336,5,手腕组成-1/cross recessed pan head screws gb-10,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+23,338,5,手腕组成-1/cross recessed pan head screws gb-14,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+24,331,5,手腕组成-1/cross recessed pan head screws gb-17,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+25,339,5,手腕组成-1/cross recessed pan head screws gb-16,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+26,340,5,手腕组成-1/cross recessed pan head screws gb-18,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+27,345,5,手腕组成-1/固定板J6-2,默认,16664.4972,1356
+28,402,5,手腕组成-1/固定板J6-1,默认,16664.4972,1356
+29,343,5,手腕组成-1/法兰-J6-1,默认,2902.61541,904
+30,344,5,手腕组成-1/cross recessed pan head screws gb-15,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+33,398,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id243_x_t.stp-1,默认,237.171396,818
+34,399,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id228_x_t.stp-1,默认,959.141615,916
+35,396,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id238_x_t.stp-1,默认,955.286287,8694
+36,397,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id233_x_t.stp-1,默认,2158.59284,39682
+37,400,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id223_x_t.stp-1,默认,4.1887902,5852
+38,367,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id218_x_t.stp-1,默认,4.1887902,5852
+39,355,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id148_x_t.stp-1,默认,4.1887902,5852
+40,350,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id183_x_t.stp-1,默认,4.1887902,5852
+41,353,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id173_x_t.stp-1,默认,90.6663356,2392
+42,373,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-3,默认,107.58502,20282
+43,368,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id208_x_t.stp-1,默认,4.1887902,5852
+44,369,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id178_x_t.stp-1,默认,4.1887902,5852
+45,354,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id168_x_t.stp-1,默认,4.1887902,5852
+46,359,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id198_x_t.stp-1,默认,4.1887902,5852
+47,349,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id213_x_t.stp-1,默认,4.1887902,5852
+48,370,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id163_x_t.stp-1,默认,4.1887902,5852
+49,364,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id188_x_t.stp-1,默认,4.1887902,5852
+50,352,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id203_x_t.stp-1,默认,4.1887902,5852
+51,363,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id193_x_t.stp-1,默认,4.1887902,5852
+52,365,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id158_x_t.stp-1,默认,4.1887902,5852
+53,360,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id143_x_t.stp-1,默认,4.1887902,5852
+54,375,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id138_x_t.stp-1,默认,4.1887902,5852
+55,351,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id153_x_t.stp-1,默认,4.1887902,5852
+56,366,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id128_x_t.stp-1,默认,107.795824,2216
+57,371,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id133_x_t.stp-1,默认,4.1887902,5852
+58,376,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-1,默认,107.58502,20282
+59,362,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-2,默认,107.58502,20282
+60,387,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id80_x_t.stp-1,默认,20.3879451,5852
+61,380,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id55_x_t.stp-1,默认,364.36688,4724
+62,392,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id25_x_t.stp-1,默认,59511.4273,18102
+63,393,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id18_x_t.stp-2,默认,137.273621,28088
+64,374,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-5,默认,107.58502,20282
+65,372,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-4,默认,107.58502,20282
+66,356,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id105_x_t.stp-1,默认,216.664337,4558
+67,357,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id100_x_t.stp-1,默认,20.3879451,5852
+68,378,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id95_x_t.stp-1,默认,20.3879451,5852
+69,381,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id75_x_t.stp-1,默认,20.3879451,5852
+70,390,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id65_x_t.stp-1,默认,20.3879451,5852
+71,383,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id50_x_t.stp-1,默认,20.3879451,5852
+72,377,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id110_x_t.stp-1,默认,562.292229,6008
+73,388,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id45_x_t.stp-1,默认,20.3879451,5852
+74,382,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/移动面2_id35_x_t.stp-1,默认,8258.46523,28828
+75,394,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id60_x_t.stp-1,默认,20.3879451,5852
+76,361,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id85_x_t.stp-1,默认,20.3879451,5852
+77,391,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id70_x_t.stp-1,默认,20.3879451,5852
+78,395,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id40_x_t.stp-1,默认,20.3879451,5852
+79,358,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id90_x_t.stp-1,默认,20.3879451,5852
+80,389,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id30_x_t.stp-1,默认,9016.26821,26528
+81,384,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id18_x_t.stp-1,默认,137.273621,28088
+82,385,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id13_x_t.stp-1,默认,849.460078,8538
+83,379,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id6_x_t.stp-1,默认,6.7072116,13704
+84,386,5,手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id6_x_t.stp-2,默认,6.7072116,13704
+85,403,5,手腕组成-1/cross recessed pan head screws gb-5,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+86,401,5,手腕组成-1/cross recessed pan head screws gb-1,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+87,346,5,手腕组成-1/法兰-J6-2,默认,2902.61541,904
+88,342,5,手腕组成-1/cross recessed pan head screws gb-9,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+89,341,5,手腕组成-1/J6安装板-1,默认,5785.66819,1448
+90,332,5,手腕组成-1/cross recessed pan head screws gb-4,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+91,335,5,手腕组成-1/cross recessed pan head screws gb-2,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+92,327,5,手腕组成-1/cross recessed pan head screws gb-3,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+93,334,5,手腕组成-1/cross recessed pan head screws gb-6,GB_CROSS_SCREWS_TYPE1 M4X8-8  H type-N,213.502007,1916
+95,248,2,大臂组成-1/大臂驱动轴-J2主动-1,默认,18813.6107,2014
+96,249,2,大臂组成-1/电机法兰-J2-1,默认,11641.0121,1502
+97,247,2,大臂组成-1/大臂驱动轴-J2从动-1,默认,18813.6107,2014
+98,246,2,大臂组成-1/主动大臂98_HY-1,默认,165079.517,3520
+99,250,2,大臂组成-1/主动大臂98_HY-2,默认,165079.517,3520
+100,242,2,大臂组成-1/circlips for shaft--type a large gb-1,GB_CONNECTING_PIECE_RING_RRA 25,270.4218,708
+101,251,2,大臂组成-1/hexagon socket head cap screws gb-1,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+104,214,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-1,默认,19.597226,14730
+105,215,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-4,默认,19.597226,14730
+106,216,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-6,默认,19.597226,14730
+107,226,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/6248_0001.stp-1,默认,5902.6534,5724
+108,225,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/6248_3D0001.stp-1,默认,194541.997,18104
+109,210,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/PCB.stp-1,默认,4266.69632,18138
+110,218,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-2,默认,19.597226,14730
+111,213,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-3,默认,19.597226,14730
+112,219,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-5,默认,19.597226,14730
+113,220,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-1,默认,77.7238978,19812
+114,227,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-2,默认,77.7238978,19812
+115,221,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-7,默认,108.901659,20964
+116,234,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-9,默认,53.4486051,26206
+117,229,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-8,默认,108.901659,20964
+118,212,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-2,默认,53.4486051,26206
+119,238,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-6,默认,53.4486051,26206
+120,232,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-3,默认,53.4486051,26206
+121,230,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-2,默认,108.901659,20964
+122,222,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-1,默认,108.901659,20964
+123,228,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-1,默认,53.4486051,26206
+124,211,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-3,默认,108.901659,20964
+125,231,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-4,默认,108.901659,20964
+126,237,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-10,默认,53.4486051,26206
+127,240,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-5,默认,53.4486051,26206
+128,233,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-7,默认,53.4486051,26206
+129,239,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-8,默认,53.4486051,26206
+130,217,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-5,默认,108.901659,20964
+131,224,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-6,默认,108.901659,20964
+132,235,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-11,默认,53.4486051,26206
+133,241,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-12,默认,53.4486051,26206
+134,223,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-3,默认,77.7238978,19812
+135,236,2,大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-4,默认,53.4486051,26206
+136,206,2,大臂组成-1/hexagon socket head cap screws gb-5,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+137,244,2,大臂组成-1/cross recessed pan head screws gb-2,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+138,191,2,大臂组成-1/cross recessed pan head screws gb-6,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+139,190,2,大臂组成-1/cross recessed pan head screws gb-3,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+140,192,2,大臂组成-1/cross recessed pan head screws gb-4,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+141,189,2,大臂组成-1/cross recessed pan head screws gb-5,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+142,184,2,大臂组成-1/hexagon socket head cap screws gb-2,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+143,186,2,大臂组成-1/cross recessed pan head screws gb-7,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+144,193,2,大臂组成-1/hexagon socket head cap screws gb-4,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+145,194,2,大臂组成-1/hexagon socket head cap screws gb-6,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+146,195,2,大臂组成-1/hexagon socket head cap screws gb-7,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+147,188,2,大臂组成-1/hexagon socket head cap screws gb-3,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+148,185,2,大臂组成-1/hexagon socket head cap screws gb-8,GB_FASTENER_SCREWS_HSHCS M5X8-N,398.856128,1680
+149,182,1,deep groove ball bearings gb-1,Rolling bearings 16005 GB 276-94,7702.61906,27702
+150,404,4,cross recessed pan head screws gb-1,GB_CROSS_SCREWS_TYPE1 M3X10-10  H type-N,116.202723,1476
+151,180,2,轴承座-J3-主动-1,默认,29656.6346,1678
+152,181,2,小臂关节固定-1,默认,42048.0207,1512
+154,179,0,J1底座组成-1/内六角圆柱头螺钉M5×16-4,默认,561.927779,1912
+155,178,0,J1底座组成-1/内六角圆柱头螺钉M5×16-3,默认,561.927779,1912
+156,177,0,J1底座组成-1/内六角圆柱头螺钉M5×16-2,默认,561.927779,1912
+157,176,0,J1底座组成-1/cross recessed pan head screws gb-6,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+158,168,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-3",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+159,172,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-6",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+160,173,0,J1底座组成-1/内六角圆柱头螺钉M3.5×50-3,默认,548.588613,686
+161,165,0,J1底座组成-1/内六角圆柱头螺钉M3.5×50-4,默认,548.588613,686
+162,164,0,J1底座组成-1/内六角圆柱头螺钉M3.5×50-2,默认,548.588613,686
+163,162,0,J1底座组成-1/内六角圆柱头螺钉M5×16-5,默认,561.927779,1912
+164,170,0,J1底座组成-1/内六角圆柱头螺钉M5×16-6,默认,561.927779,1912
+165,171,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-2",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+166,169,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-4",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+167,174,0,J1底座组成-1/cross recessed pan head screws gb-2,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+168,163,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-5",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+169,166,0,J1底座组成-1/cross recessed pan head screws gb-3,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+170,167,0,J1底座组成-1/cross recessed pan head screws gb-4,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+171,175,0,J1底座组成-1/cross recessed pan head screws gb-5,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+172,150,0,J1底座组成-1/接口法兰-电机-J1-1,默认,14510.9294,1310
+173,154,0,J1底座组成-1/底面-3,默认,236062.17,2638
+174,149,0,J1底座组成-1/电机底座-2,默认,162236.058,4122
+176,156,0,J1底座组成-1/电机-J1-1/GO-M8010-6电机3D模型-1,默认,193692.657,117270
+177,151,0,J1底座组成-1/deep groove ball bearings gb-1,Rolling bearings 16010 GB 276-94,24148.3576,31536
+178,158,0,J1底座组成-1/thrust ball bearings gb-4,Rolling bearings 51108 GB 301-1995,14624.4995,29216
+179,152,0,J1底座组成-1/plain parallel keys-1,GB_CONNECTING_PIECE_KEYS_CSK 5X16,367.275538,332
+180,159,0,J1底座组成-1/内六角圆柱头螺钉M5×16-1,默认,561.927779,1912
+181,157,0,J1底座组成-1/轴承座-J1-1,默认,168282.159,2650
+182,160,0,J1底座组成-1/内六角圆柱头螺钉M3.5×50-1,默认,548.588613,686
+183,161,0,J1底座组成-1/cross recessed pan head screws gb-1,GB_CROSS_SCREWS_TYPE1 M4X10-10  H type-N,238.634739,1722
+184,153,0,"J1底座组成-1/hex nuts, style 1-grades ab gb-1",GB_FASTENER_NUT_SNAB1 M5-N,190.608465,1154
+185,407,4,cross recessed pan head screws gb-7,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+187,21,1,驱动臂安装座-1/驱动臂夹板-2,默认,105838.594,2430
+188,20,1,驱动臂安装座-1/基座固定杆-2,默认,8975.32377,288
+189,19,1,驱动臂安装座-1/hexagon socket head cap screws gb-7,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+190,22,1,驱动臂安装座-1/基座固定杆-1,默认,8975.32377,288
+191,15,1,驱动臂安装座-1/法兰座-J1-1,默认,76303.7175,2510
+192,16,1,驱动臂安装座-1/安装座底板-J2-1,默认,168352.157,2654
+193,17,1,驱动臂安装座-1/驱动臂夹板-1,默认,105838.594,2430
+194,23,1,驱动臂安装座-1/hexagon socket head cap screws gb-13,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+195,18,1,驱动臂安装座-1/hexagon socket head cap screws gb-20,GB_FASTENER_SCREWS_HSHCS M5X16-N,555.935761,1328
+196,5,1,驱动臂安装座-1/hexagon socket head cap screws gb-11,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+197,9,1,驱动臂安装座-1/hexagon socket head cap screws gb-15,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+198,10,1,驱动臂安装座-1/hexagon socket head cap screws gb-17,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+199,3,1,驱动臂安装座-1/hexagon socket head cap screws gb-9,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+200,14,1,驱动臂安装座-1/hexagon socket head cap screws gb-21,GB_FASTENER_SCREWS_HSHCS M5X16-N,555.935761,1328
+201,2,1,驱动臂安装座-1/hexagon socket head cap screws gb-8,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+202,6,1,驱动臂安装座-1/hexagon socket head cap screws gb-12,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+203,13,1,驱动臂安装座-1/hexagon socket head cap screws gb-16,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+204,12,1,驱动臂安装座-1/hexagon socket head cap screws gb-22,GB_FASTENER_SCREWS_HSHCS M5X16-N,555.935761,1328
+205,11,1,驱动臂安装座-1/hexagon socket head cap screws gb-23,GB_FASTENER_SCREWS_HSHCS M5X16-N,555.935761,1328
+206,7,1,驱动臂安装座-1/hexagon socket head cap screws gb-18,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+207,8,1,驱动臂安装座-1/hexagon socket head cap screws gb-19,GB_FASTENER_SCREWS_HSHCS M6X10-N,675.345509,1634
+208,4,1,驱动臂安装座-1/hexagon socket head cap screws gb-10,GB_FASTENER_SCREWS_HSHCS M5X10-N,438.126036,1602
+209,24,1,轴承座J2-1,默认,33765.6022,1886
+210,25,2,轴承座-J3-从动-1,默认,29133.2977,1942
+211,26,2,deep groove ball bearings gb-4,Rolling bearings 16004 GB 276-94,6601.36386,26628
+213,137,3,手臂关节组成-1/hexagon socket head cap screws gb-3,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+214,138,3,手臂关节组成-1/hexagon socket head cap screws gb-5,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+215,140,3,手臂关节组成-1/hexagon socket head cap screws gb-16,GB_FASTENER_SCREWS_HSHCS M3X8-N,119.054597,1394
+216,136,3,手臂关节组成-1/hexagon socket head cap screws gb-13,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+217,134,3,手臂关节组成-1/hexagon socket head cap screws gb-4,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+218,141,3,手臂关节组成-1/hexagon socket head cap screws gb-18,GB_FASTENER_SCREWS_HSHCS M3X8-N,119.054597,1394
+219,132,3,手臂关节组成-1/cross recessed pan head screws gb-4,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+220,142,3,手臂关节组成-1/cross recessed pan head screws gb-3,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+221,139,3,手臂关节组成-1/hexagon socket head cap screws gb-11,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+222,135,3,手臂关节组成-1/hexagon socket head cap screws gb-12,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+223,131,3,手臂关节组成-1/hexagon socket head cap screws gb-17,GB_FASTENER_SCREWS_HSHCS M3X8-N,119.054597,1394
+224,143,3,手臂关节组成-1/cross recessed pan head screws gb-5,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+225,65,3,手臂关节组成-1/小臂驱动轴-J3主动-1,默认,16730.87,2038
+226,62,3,手臂关节组成-1/小臂驱动轴-J3从动-1,默认,19726.4202,2366
+229,44,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/DM_4340_3D_1_1_1_1_4.stp-1,默认,96457.2149,6990
+231,35,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4310_202409130001.stp-1,默认,4894.09912,9664
+232,47,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4340__3D_20240814_1_2_4.stp-1,默认,5708.41672,45476
+233,52,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-3,默认,47.2999525,2398
+234,59,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-5,默认,47.2999525,2398
+235,57,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-3,默认,49.8754375,23016
+236,46,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-4,默认,37.4824698,2724
+237,45,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-6,默认,54.4950293,21252
+238,50,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-1,默认,47.2999525,2398
+239,58,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-6,默认,47.2999525,2398
+240,60,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-7,默认,47.2999525,2398
+241,40,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-2,默认,37.4824698,2724
+242,55,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-2,默认,49.8754375,23016
+243,54,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-4,默认,49.8754375,23016
+244,39,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-1,默认,37.4824698,2724
+245,36,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-1,默认,54.4950293,21252
+246,37,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-3,默认,54.4950293,21252
+247,49,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4040V300.stp-1,默认,5259.39192,8394
+248,43,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-3,默认,37.4824698,2724
+249,38,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-4,默认,54.4950293,21252
+250,56,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-2,默认,47.2999525,2398
+251,42,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-2,默认,54.4950293,21252
+252,41,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-5,默认,54.4950293,21252
+253,53,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-4,默认,47.2999525,2398
+254,51,3,手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-1,默认,49.8754375,23016
+255,64,3,手臂关节组成-1/circlips for shaft--type a large gb-2,GB_CONNECTING_PIECE_RING_RRA 25,270.4218,708
+256,32,3,手臂关节组成-1/小臂关节转换-从动-1,默认,58582.5018,2570
+257,61,3,手臂关节组成-1/小臂关节转换-主动-1,默认,54149.7648,1800
+258,63,3,手臂关节组成-1/电机法兰-J3-1,默认,7226.93299,1512
+259,29,3,手臂关节组成-1/电机固定板J4-3,默认,24415.0938,1264
+260,67,3,手臂关节组成-1/hexagon socket head cap screws gb-1,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+261,66,3,手臂关节组成-1/plain parallel keys-1,GB_CONNECTING_PIECE_KEYS_CSK 5X20,465.995538,300
+262,30,3,手臂关节组成-1/hexagon socket head cap screws gb-10,GB_FASTENER_SCREWS_HSHCS M4X8-N,235.454887,1608
+265,85,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-2,默认,258.61129,23708
+266,89,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-3,默认,107.58502,20282
+267,93,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-6,默认,107.58502,20282
+268,91,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-4,默认,107.58502,20282
+269,88,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-1,默认,258.61129,23708
+270,87,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-1,默认,107.58502,20282
+271,90,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-2,默认,107.58502,20282
+272,92,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-5,默认,107.58502,20282
+273,108,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/镜向1_id198_x_t.step-1,默认,57.7956906,12508
+274,109,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_8__id173_x_t.step-1,默认,4.11164943,8920
+275,97,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_13__id168_x_t.step-1,默认,4.11164943,8188
+276,105,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_9__id163_x_t.step-1,默认,4.11164943,8188
+277,104,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/圆角3_id208_x_t.step-1,默认,57.7956906,12508
+278,119,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_12__id178_x_t.step-1,默认,4.11164943,8804
+279,106,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-1,默认,33.3754714,20048
+280,99,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id153_x_t.step-1,默认,6.3706263,5852
+281,115,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/圆角4_id188_x_t.step-1,默认,2362.0918,41800
+282,102,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id158_x_t.step-1,默认,5514.32366,85610
+283,112,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id148_x_t.step-1,默认,6.3706263,5852
+284,95,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id245_x_t.step-1,默认,12522.9273,20042
+285,100,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_10__id203_x_t.step-1,默认,4.11164943,8222
+286,117,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id235_x_t.step-1,默认,1108.59671,7962
+287,86,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id240_x_t.step-1,默认,2735.06797,35876
+288,113,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-2,默认,33.3754714,20048
+289,107,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id218_x_t.step-1,默认,2221.52867,1136
+290,118,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_11__id193_x_t.step-1,默认,4.11164943,8996
+291,94,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id250_x_t.step-1,默认,85784.9349,47156
+292,96,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id230_x_t.step-1,默认,2171.99552,9774
+293,111,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_14__id213_x_t.step-1,默认,4.11164943,8248
+294,101,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_7__id183_x_t.step-1,默认,4.11164943,8920
+295,110,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id118_x_t.step-1,默认,6.3706263,5852
+296,124,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id93_x_t.step-1,默认,6.3706263,5852
+297,72,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id63_x_t.step-1,默认,6.3706263,5852
+298,114,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id138_x_t.step-1,默认,6.3706263,5852
+299,121,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id113_x_t.step-1,默认,6.3706263,5852
+300,122,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id103_x_t.step-1,默认,6.3706263,5852
+301,116,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id133_x_t.step-1,默认,6.3706263,5852
+302,125,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id88_x_t.step-1,默认,6.3706263,5852
+303,120,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id128_x_t.step-1,默认,6.3706263,5852
+304,123,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id98_x_t.step-1,默认,6.3706263,5852
+305,127,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id78_x_t.step-1,默认,6.3706263,5852
+306,129,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id108_x_t.step-1,默认,6.3706263,5852
+307,126,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id83_x_t.step-1,默认,6.3706263,5852
+308,103,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id143_x_t.step-1,默认,6.3706263,5852
+309,98,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id123_x_t.step-1,默认,6.3706263,5852
+310,128,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id73_x_t.step-1,默认,6.3706263,5852
+311,73,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id68_x_t.step-1,默认,224.633462,1560
+312,77,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-2,默认,69.6996408,16720
+313,71,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id23_x_t.step-1,默认,6.3706263,5852
+314,75,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id43_x_t.step-1,默认,6.3706263,5852
+315,74,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id58_x_t.step-1,默认,6.3706263,5852
+316,79,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id33_x_t.step-1,默认,6.3706263,5852
+317,81,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id18_x_t.step-1,默认,480.314959,2926
+318,83,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id48_x_t.step-1,默认,6.3706263,5852
+319,84,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id28_x_t.step-1,默认,6.3706263,5852
+320,82,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id13_x_t.step-1,默认,13933.6342,25468
+321,76,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id53_x_t.step-1,默认,6.3706263,5852
+322,78,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id38_x_t.step-1,默认,187.523379,1550
+323,80,3,手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-1,默认,69.6996408,16720
+324,28,3,手臂关节组成-1/circlips for shaft--type a large gb-4,GB_CONNECTING_PIECE_RING_RRA 20,153.892707,692
+325,68,3,手臂关节组成-1/hexagon socket head cap screws gb-15,GB_FASTENER_SCREWS_HSHCS M3X8-N,119.054597,1394
+326,31,3,手臂关节组成-1/cross recessed pan head screws gb-2,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+327,130,3,手臂关节组成-1/cross recessed pan head screws gb-9,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+328,147,3,手臂关节组成-1/cross recessed pan head screws gb-12,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+329,146,3,手臂关节组成-1/cross recessed pan head screws gb-11,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+330,144,3,手臂关节组成-1/cross recessed pan head screws gb-7,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+331,133,3,手臂关节组成-1/cross recessed pan head screws gb-6,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+332,145,3,手臂关节组成-1/cross recessed pan head screws gb-10,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+333,324,2,hexagon socket head cap screws gb-2,GB_FASTENER_SCREWS_HSHCS M4X25-N,449.083187,1056
+335,323,4,小臂组成-1/小臂-同步带侧-2,默认,28873.2428,1152
+336,261,4,小臂组成-1/小臂-同步带侧-1,默认,28873.2428,1152
+337,260,4,小臂组成-1/小臂固定板-J4-1,默认,19750.287,1552
+338,259,4,小臂组成-1/电机固定板J5-1,默认,8119.07542,1872
+341,278,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-2,默认,258.61129,23708
+342,282,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-3,默认,107.58502,20282
+343,286,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-6,默认,107.58502,20282
+344,284,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-4,默认,107.58502,20282
+345,281,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-1,默认,258.61129,23708
+346,280,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-1,默认,107.58502,20282
+347,283,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-2,默认,107.58502,20282
+348,285,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-5,默认,107.58502,20282
+349,301,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/镜向1_id198_x_t.step-1,默认,57.7956906,12508
+350,302,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_8__id173_x_t.step-1,默认,4.11164943,8920
+351,290,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_13__id168_x_t.step-1,默认,4.11164943,8188
+352,298,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_9__id163_x_t.step-1,默认,4.11164943,8188
+353,297,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/圆角3_id208_x_t.step-1,默认,57.7956906,12508
+354,312,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_12__id178_x_t.step-1,默认,4.11164943,8804
+355,299,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-1,默认,33.3754714,20048
+356,292,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id153_x_t.step-1,默认,6.3706263,5852
+357,308,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/圆角4_id188_x_t.step-1,默认,2362.0918,41800
+358,295,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id158_x_t.step-1,默认,5514.32366,85610
+359,305,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id148_x_t.step-1,默认,6.3706263,5852
+360,288,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id245_x_t.step-1,默认,12522.9273,20042
+361,293,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_10__id203_x_t.step-1,默认,4.11164943,8222
+362,310,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id235_x_t.step-1,默认,1108.59671,7962
+363,279,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id240_x_t.step-1,默认,2735.06797,35876
+364,306,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-2,默认,33.3754714,20048
+365,300,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id218_x_t.step-1,默认,2221.52867,1136
+366,311,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_11__id193_x_t.step-1,默认,4.11164943,8996
+367,287,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id250_x_t.step-1,默认,85784.9349,47156
+368,289,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id230_x_t.step-1,默认,2171.99552,9774
+369,304,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_14__id213_x_t.step-1,默认,4.11164943,8248
+370,294,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_7__id183_x_t.step-1,默认,4.11164943,8920
+371,303,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id118_x_t.step-1,默认,6.3706263,5852
+372,317,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id93_x_t.step-1,默认,6.3706263,5852
+373,265,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id63_x_t.step-1,默认,6.3706263,5852
+374,307,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id138_x_t.step-1,默认,6.3706263,5852
+375,314,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id113_x_t.step-1,默认,6.3706263,5852
+376,315,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id103_x_t.step-1,默认,6.3706263,5852
+377,309,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id133_x_t.step-1,默认,6.3706263,5852
+378,318,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id88_x_t.step-1,默认,6.3706263,5852
+379,313,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id128_x_t.step-1,默认,6.3706263,5852
+380,316,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id98_x_t.step-1,默认,6.3706263,5852
+381,320,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id78_x_t.step-1,默认,6.3706263,5852
+382,322,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id108_x_t.step-1,默认,6.3706263,5852
+383,319,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id83_x_t.step-1,默认,6.3706263,5852
+384,296,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id143_x_t.step-1,默认,6.3706263,5852
+385,291,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id123_x_t.step-1,默认,6.3706263,5852
+386,321,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id73_x_t.step-1,默认,6.3706263,5852
+387,266,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id68_x_t.step-1,默认,224.633462,1560
+388,270,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-2,默认,69.6996408,16720
+389,264,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id23_x_t.step-1,默认,6.3706263,5852
+390,268,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id43_x_t.step-1,默认,6.3706263,5852
+391,267,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id58_x_t.step-1,默认,6.3706263,5852
+392,272,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id33_x_t.step-1,默认,6.3706263,5852
+393,274,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id18_x_t.step-1,默认,480.314959,2926
+394,276,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id48_x_t.step-1,默认,6.3706263,5852
+395,277,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id28_x_t.step-1,默认,6.3706263,5852
+396,275,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id13_x_t.step-1,默认,13933.6342,25468
+397,269,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id53_x_t.step-1,默认,6.3706263,5852
+398,271,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id38_x_t.step-1,默认,187.523379,1550
+399,273,4,小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-1,默认,69.6996408,16720
+400,325,4,cross recessed pan head screws gb-8,GB_CROSS_SCREWS_TYPE1 M4X12-12  H type-N,263.767471,1670
+401,256,2,deep groove ball bearings gb-3,Rolling bearings 61905 GB 276-94,5963.66914,29280
+402,257,2,hexagon socket head cap screws gb-12,GB_FASTENER_SCREWS_HSHCS M4X12-N,285.720369,1338
+403,406,4,deep groove ball bearings gb-5,Rolling bearings 607 GB 276-94,1085.32504,23260
+404,405,4,deep groove ball bearings gb-6,Rolling bearings 607 GB 276-94,1085.32504,23260
+405,196,2,大臂组成-1/cross recessed pan head screws gb-11,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+406,197,2,大臂组成-1/cross recessed pan head screws gb-12,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+407,187,2,大臂组成-1/cross recessed pan head screws gb-13,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+408,200,2,大臂组成-1/cross recessed pan head screws gb-14,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+409,201,2,大臂组成-1/cross recessed pan head screws gb-15,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+410,199,2,大臂组成-1/cross recessed pan head screws gb-16,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+411,198,2,大臂组成-1/cross recessed pan head screws gb-17,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+412,203,2,大臂组成-1/cross recessed pan head screws gb-18,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+413,204,2,大臂组成-1/cross recessed pan head screws gb-19,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+414,202,2,大臂组成-1/cross recessed pan head screws gb-20,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+415,205,2,大臂组成-1/cross recessed pan head screws gb-8,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+416,255,2,大臂组成-1/cross recessed pan head screws gb-9,GB_CROSS_SCREWS_TYPE1 M4X20-20  H type-N,364.298398,1350
+417,245,2,大臂组成-1/大臂支撑杆-1,默认,7047.23972,288
+418,254,2,大臂组成-1/大臂支撑杆-10,默认,7047.23972,288
+419,243,2,大臂组成-1/大臂支撑杆-2,默认,7047.23972,288
+420,252,2,大臂组成-1/大臂支撑杆-7,默认,7047.23972,288
+421,207,2,大臂组成-1/大臂支撑杆-8,默认,7047.23972,288
+422,253,2,大臂组成-1/大臂支撑杆-9,默认,7047.23972,288

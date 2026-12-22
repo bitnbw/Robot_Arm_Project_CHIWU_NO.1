@@ -1,0 +1,25 @@
+﻿件A,件B,名称A,名称B
+172,191,接口法兰-电机-J1-1,法兰座-J1-1
+177,191,deep groove ball bearings gb-1,法兰座-J1-1
+178,191,thrust ball bearings gb-4,法兰座-J1-1
+179,191,plain parallel keys-1,法兰座-J1-1
+10,97,deep groove ball bearings gb-2,大臂驱动轴-J2从动-1
+149,95,deep groove ball bearings gb-1,大臂驱动轴-J2主动-1
+149,100,deep groove ball bearings gb-1,circlips for shaft--type a large gb-1
+152,225,小臂关节固定-1,小臂驱动轴-J3主动-1
+152,258,小臂关节固定-1,电机法兰-J3-1
+152,261,小臂关节固定-1,plain parallel keys-1
+211,226,deep groove ball bearings gb-4,小臂驱动轴-J3从动-1
+211,324,deep groove ball bearings gb-4,circlips for shaft--type a large gb-4
+401,225,deep groove ball bearings gb-3,小臂驱动轴-J3主动-1
+401,255,deep groove ball bearings gb-3,circlips for shaft--type a large gb-2
+282,1,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-3
+282,3,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-4
+282,4,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-2
+282,5,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-5
+282,6,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-6
+282,150,MINIF11配42步进_id158_x_t.step-1,cross recessed pan head screws gb-1
+282,337,MINIF11配42步进_id158_x_t.step-1,小臂固定板-J4-1
+403,29,deep groove ball bearings gb-5,法兰-J6-1
+404,87,deep groove ball bearings gb-6,法兰-J6-2
+36,900,MINIF8配35步进电机安装方案_id233_x_t.stp-1,J6输出参考盘

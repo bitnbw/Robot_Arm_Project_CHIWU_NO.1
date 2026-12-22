@@ -1,0 +1,34 @@
+# Python and regenerated simulations
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+/build/
+
+# Local CAD and office working files
+~$*
+*.sldprt.bak
+*.sldasm.bak
+*.swar
+*.log
+*.tmp
+*.bak
+
+# Local environments, browser caches and archives
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+edge-test/
+edge-local/
+_lib/
+*.zip
+*.7z
+*.whl
+*.dll
+*.pyd

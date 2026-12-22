@@ -1,0 +1,37 @@
+﻿分类,编号A,零件A,编号B,零件B,交叠mm3,交集实体数,内核码
+外部,417,大臂支撑杆-1,367,MINIF11配42步进_id250_x_t.step-1,1314.80562,1,0
+外部,417,大臂支撑杆-1,335,小臂-同步带侧-2,397.184088,1,0
+外部,421,大臂支撑杆-8,335,小臂-同步带侧-2,396.99697,1,0
+外部,421,大臂支撑杆-8,360,MINIF11配42步进_id245_x_t.step-1,352.629073,1,0
+外部,418,大臂支撑杆-10,335,小臂-同步带侧-2,333.584893,1,0
+外部,421,大臂支撑杆-8,396,MINIF11配42步进_id13_x_t.step-1,150.013085,1,0
+外部,417,大臂支撑杆-1,336,小臂-同步带侧-1,124.978921,1,0
+外部,418,大臂支撑杆-10,338,电机固定板J5-1,124.366927,1,0
+外部,421,大臂支撑杆-8,341,MINIF11配42步进_id270_x_t.step-2,55.2709722,1,0
+外部,99,主动大臂98_HY-2,219,cross recessed pan head screws gb-4,40.0607564,1,0
+外部,98,主动大臂98_HY-1,330,cross recessed pan head screws gb-7,40.0607541,1,0
+外部,421,大臂支撑杆-8,336,小臂-同步带侧-1,26.3911154,1,0
+外部,98,主动大臂98_HY-1,87,法兰-J6-2,12.3039269,1,0
+接口,178,thrust ball bearings gb-4,191,法兰座-J1-1,295.440609,1,0
+接口,152,小臂关节固定-1,261,plain parallel keys-1,173.385453,1,0
+接口,179,plain parallel keys-1,191,法兰座-J1-1,155.528277,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,1,cross recessed pan head screws gb-3,35.3429174,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,3,cross recessed pan head screws gb-4,35.3429174,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,4,cross recessed pan head screws gb-2,35.3429174,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,5,cross recessed pan head screws gb-5,35.3429174,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,6,cross recessed pan head screws gb-6,35.3429174,1,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,150,cross recessed pan head screws gb-1,35.3429174,1,0
+接口,172,接口法兰-电机-J1-1,191,法兰座-J1-1,0,0,0
+接口,177,deep groove ball bearings gb-1,191,法兰座-J1-1,0,0,0
+接口,10,deep groove ball bearings gb-2,97,大臂驱动轴-J2从动-1,0,0,0
+接口,149,deep groove ball bearings gb-1,95,大臂驱动轴-J2主动-1,0,0,0
+接口,149,deep groove ball bearings gb-1,100,circlips for shaft--type a large gb-1,0,0,0
+接口,152,小臂关节固定-1,225,小臂驱动轴-J3主动-1,0,0,0
+接口,152,小臂关节固定-1,258,电机法兰-J3-1,0,0,0
+接口,211,deep groove ball bearings gb-4,226,小臂驱动轴-J3从动-1,0,0,0
+接口,211,deep groove ball bearings gb-4,324,circlips for shaft--type a large gb-4,0,0,0
+接口,401,deep groove ball bearings gb-3,225,小臂驱动轴-J3主动-1,0,0,0
+接口,401,deep groove ball bearings gb-3,255,circlips for shaft--type a large gb-2,0,0,0
+接口,282,MINIF11配42步进_id158_x_t.step-1,337,小臂固定板-J4-1,0,0,0
+接口,403,deep groove ball bearings gb-5,29,法兰-J6-1,0,0,0
+接口,404,deep groove ball bearings gb-6,87,法兰-J6-2,0,0,0

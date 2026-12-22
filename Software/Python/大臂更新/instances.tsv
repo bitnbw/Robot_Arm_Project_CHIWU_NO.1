@@ -1,0 +1,423 @@
+﻿id	name	new_id
+1	cross recessed pan head screws gb-3	410
+2	cross recessed pan head screws gb-10	421
+3	cross recessed pan head screws gb-4	419
+4	cross recessed pan head screws gb-2	418
+5	cross recessed pan head screws gb-5	420
+6	cross recessed pan head screws gb-6	411
+7	cross recessed pan head screws gb-9	422
+8	hexagon socket head cap screws gb-15	409
+9	轴承座J2-2	414
+10	deep groove ball bearings gb-2	412
+11	hexagon socket head cap screws gb-14	416
+12	hexagon socket head cap screws gb-13	417
+13	hexagon socket head cap screws gb-3	415
+14	hexagon socket head cap screws gb-4	413
+15	hexagon socket head cap screws gb-5	408
+16	手腕组成-1	328
+17	手腕组成-1/cross recessed pan head screws gb-8	401
+18	手腕组成-1/cross recessed pan head screws gb-12	396
+19	手腕组成-1/cross recessed pan head screws gb-11	397
+20	手腕组成-1/cross recessed pan head screws gb-13	405
+21	手腕组成-1/cross recessed pan head screws gb-7	404
+22	手腕组成-1/cross recessed pan head screws gb-10	399
+23	手腕组成-1/cross recessed pan head screws gb-14	398
+24	手腕组成-1/cross recessed pan head screws gb-17	402
+25	手腕组成-1/cross recessed pan head screws gb-16	400
+26	手腕组成-1/cross recessed pan head screws gb-18	403
+27	手腕组成-1/固定板J6-2	389
+28	手腕组成-1/固定板J6-1	330
+29	手腕组成-1/法兰-J6-1	334
+30	手腕组成-1/cross recessed pan head screws gb-15	391
+31	手腕组成-1/谐波减速器-J6-1	335
+32	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1	336
+33	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id243_x_t.stp-1	352
+34	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id228_x_t.stp-1	343
+35	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id238_x_t.stp-1	353
+36	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id233_x_t.stp-1	350
+37	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id223_x_t.stp-1	354
+38	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id218_x_t.stp-1	337
+39	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id148_x_t.stp-1	357
+40	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id183_x_t.stp-1	355
+41	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id173_x_t.stp-1	347
+42	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-3	365
+43	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id208_x_t.stp-1	348
+44	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id178_x_t.stp-1	351
+45	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id168_x_t.stp-1	356
+46	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id198_x_t.stp-1	339
+47	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id213_x_t.stp-1	344
+48	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id163_x_t.stp-1	341
+49	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id188_x_t.stp-1	340
+50	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id203_x_t.stp-1	345
+51	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id193_x_t.stp-1	346
+52	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id158_x_t.stp-1	349
+53	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id143_x_t.stp-1	338
+54	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id138_x_t.stp-1	359
+55	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id153_x_t.stp-1	358
+56	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id128_x_t.stp-1	361
+57	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id133_x_t.stp-1	360
+58	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-1	342
+59	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-2	367
+60	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id80_x_t.stp-1	373
+61	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id55_x_t.stp-1	383
+62	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id25_x_t.stp-1	372
+63	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id18_x_t.stp-2	386
+64	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-5	366
+65	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id115_x_t.stp-4	369
+66	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id105_x_t.stp-1	364
+67	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id100_x_t.stp-1	368
+68	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id95_x_t.stp-1	362
+69	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id75_x_t.stp-1	381
+70	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id65_x_t.stp-1	377
+71	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id50_x_t.stp-1	375
+72	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id110_x_t.stp-1	370
+73	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id45_x_t.stp-1	387
+74	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/移动面2_id35_x_t.stp-1	388
+75	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id60_x_t.stp-1	379
+76	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id85_x_t.stp-1	363
+77	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id70_x_t.stp-1	378
+78	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id40_x_t.stp-1	382
+79	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id90_x_t.stp-1	371
+80	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id30_x_t.stp-1	376
+81	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id18_x_t.stp-1	380
+82	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id13_x_t.stp-1	384
+83	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id6_x_t.stp-1	374
+84	手腕组成-1/谐波减速器-J6-1/MINIF8.stp-1/MINIF8配35步进电机安装方案_id6_x_t.stp-2	385
+85	手腕组成-1/cross recessed pan head screws gb-5	329
+86	手腕组成-1/cross recessed pan head screws gb-1	333
+87	手腕组成-1/法兰-J6-2	331
+88	手腕组成-1/cross recessed pan head screws gb-9	390
+89	手腕组成-1/J6安装板-1	332
+90	手腕组成-1/cross recessed pan head screws gb-4	395
+91	手腕组成-1/cross recessed pan head screws gb-2	393
+92	手腕组成-1/cross recessed pan head screws gb-3	394
+93	手腕组成-1/cross recessed pan head screws gb-6	392
+94	大臂组成-1	60
+95	大臂组成-1/大臂驱动轴-J2主动-1	75
+96	大臂组成-1/电机法兰-J2-1	77
+97	大臂组成-1/大臂驱动轴-J2从动-1	66
+98	大臂组成-1/大臂-主动-1	76
+99	大臂组成-1/大臂-从动-1	65
+100	大臂组成-1/circlips for shaft--type a large gb-1	74
+101	大臂组成-1/hexagon socket head cap screws gb-1	64
+102	大臂组成-1/电机-J2-1	78
+103	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1	79
+104	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-1	85
+105	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-4	88
+106	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-6	95
+107	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/6248_0001.stp-1	81
+108	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/6248_3D0001.stp-1	80
+109	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/PCB.stp-1	82
+110	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-2	86
+111	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-3	94
+112	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M20001.stp-5	90
+113	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-1	96
+114	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-2	97
+115	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-7	107
+116	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-9	100
+117	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-8	104
+118	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-2	105
+119	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-6	108
+120	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-3	111
+121	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-2	83
+122	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-1	89
+123	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-1	99
+124	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-3	84
+125	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-4	87
+126	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-10	102
+127	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-5	101
+128	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-7	109
+129	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-8	110
+130	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-5	92
+131	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30002.stp-6	98
+132	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-11	91
+133	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-12	106
+134	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M30001.stp-3	103
+135	大臂组成-1/电机-J2-1/DM 6248 减速电机20250717_1.stp-1/_M2_50001.stp-4	93
+136	大臂组成-1/hexagon socket head cap screws gb-5	68
+137	大臂组成-1/cross recessed pan head screws gb-2	73
+138	大臂组成-1/cross recessed pan head screws gb-6	118
+139	大臂组成-1/cross recessed pan head screws gb-3	116
+140	大臂组成-1/cross recessed pan head screws gb-4	117
+141	大臂组成-1/cross recessed pan head screws gb-5	114
+142	大臂组成-1/hexagon socket head cap screws gb-2	112
+143	大臂组成-1/cross recessed pan head screws gb-7	119
+144	大臂组成-1/hexagon socket head cap screws gb-4	121
+145	大臂组成-1/hexagon socket head cap screws gb-6	113
+146	大臂组成-1/hexagon socket head cap screws gb-7	122
+147	大臂组成-1/hexagon socket head cap screws gb-3	120
+148	大臂组成-1/hexagon socket head cap screws gb-8	123
+149	deep groove ball bearings gb-1	24
+150	cross recessed pan head screws gb-1	325
+151	轴承座-J3-主动-1	133
+152	小臂关节固定-1	25
+153	J1底座组成-1	27
+154	J1底座组成-1/内六角圆柱头螺钉M5×16-4	55
+155	J1底座组成-1/内六角圆柱头螺钉M5×16-3	49
+156	J1底座组成-1/内六角圆柱头螺钉M5×16-2	48
+157	J1底座组成-1/cross recessed pan head screws gb-6	46
+158	J1底座组成-1/hex nuts, style 1-grades ab gb-3	43
+159	J1底座组成-1/hex nuts, style 1-grades ab gb-6	54
+160	J1底座组成-1/内六角圆柱头螺钉M3.5×50-3	50
+161	J1底座组成-1/内六角圆柱头螺钉M3.5×50-4	51
+162	J1底座组成-1/内六角圆柱头螺钉M3.5×50-2	52
+163	J1底座组成-1/内六角圆柱头螺钉M5×16-5	53
+164	J1底座组成-1/内六角圆柱头螺钉M5×16-6	47
+165	J1底座组成-1/hex nuts, style 1-grades ab gb-2	42
+166	J1底座组成-1/hex nuts, style 1-grades ab gb-4	45
+167	J1底座组成-1/cross recessed pan head screws gb-2	56
+168	J1底座组成-1/hex nuts, style 1-grades ab gb-5	41
+169	J1底座组成-1/cross recessed pan head screws gb-3	57
+170	J1底座组成-1/cross recessed pan head screws gb-4	58
+171	J1底座组成-1/cross recessed pan head screws gb-5	44
+172	J1底座组成-1/接口法兰-电机-J1-1	30
+173	J1底座组成-1/底面-3	33
+174	J1底座组成-1/电机底座-2	34
+175	J1底座组成-1/电机-J1-1	38
+176	J1底座组成-1/电机-J1-1/GO-M8010-6电机3D模型-1	39
+177	J1底座组成-1/deep groove ball bearings gb-1	31
+178	J1底座组成-1/thrust ball bearings gb-4	37
+179	J1底座组成-1/plain parallel keys-1	32
+180	J1底座组成-1/内六角圆柱头螺钉M5×16-1	40
+181	J1底座组成-1/轴承座-J1-1	28
+182	J1底座组成-1/内六角圆柱头螺钉M3.5×50-1	36
+183	J1底座组成-1/cross recessed pan head screws gb-1	29
+184	J1底座组成-1/hex nuts, style 1-grades ab gb-1	35
+185	cross recessed pan head screws gb-7	326
+186	驱动臂安装座-1	1
+187	驱动臂安装座-1/驱动臂夹板-2	7
+188	驱动臂安装座-1/基座固定杆-2	5
+189	驱动臂安装座-1/hexagon socket head cap screws gb-7	8
+190	驱动臂安装座-1/基座固定杆-1	3
+191	驱动臂安装座-1/法兰座-J1-1	10
+192	驱动臂安装座-1/安装座底板-J2-1	4
+193	驱动臂安装座-1/驱动臂夹板-1	2
+194	驱动臂安装座-1/hexagon socket head cap screws gb-13	9
+195	驱动臂安装座-1/hexagon socket head cap screws gb-20	6
+196	驱动臂安装座-1/hexagon socket head cap screws gb-11	12
+197	驱动臂安装座-1/hexagon socket head cap screws gb-15	11
+198	驱动臂安装座-1/hexagon socket head cap screws gb-17	16
+199	驱动臂安装座-1/hexagon socket head cap screws gb-9	13
+200	驱动臂安装座-1/hexagon socket head cap screws gb-21	18
+201	驱动臂安装座-1/hexagon socket head cap screws gb-8	15
+202	驱动臂安装座-1/hexagon socket head cap screws gb-12	14
+203	驱动臂安装座-1/hexagon socket head cap screws gb-16	17
+204	驱动臂安装座-1/hexagon socket head cap screws gb-22	19
+205	驱动臂安装座-1/hexagon socket head cap screws gb-23	23
+206	驱动臂安装座-1/hexagon socket head cap screws gb-18	21
+207	驱动臂安装座-1/hexagon socket head cap screws gb-19	22
+208	驱动臂安装座-1/hexagon socket head cap screws gb-10	20
+209	轴承座J2-1	59
+210	轴承座-J3-从动-1	134
+211	deep groove ball bearings gb-4	26
+212	手臂关节组成-1	136
+213	手臂关节组成-1/hexagon socket head cap screws gb-3	147
+214	手臂关节组成-1/hexagon socket head cap screws gb-5	148
+215	手臂关节组成-1/hexagon socket head cap screws gb-16	149
+216	手臂关节组成-1/hexagon socket head cap screws gb-13	151
+217	手臂关节组成-1/hexagon socket head cap screws gb-4	145
+218	手臂关节组成-1/hexagon socket head cap screws gb-18	144
+219	手臂关节组成-1/cross recessed pan head screws gb-4	153
+220	手臂关节组成-1/cross recessed pan head screws gb-3	143
+221	手臂关节组成-1/hexagon socket head cap screws gb-11	152
+222	手臂关节组成-1/hexagon socket head cap screws gb-12	146
+223	手臂关节组成-1/hexagon socket head cap screws gb-17	150
+224	手臂关节组成-1/cross recessed pan head screws gb-5	139
+225	手臂关节组成-1/小臂驱动轴-J3主动-1	249
+226	手臂关节组成-1/小臂驱动轴-J3从动-1	155
+227	手臂关节组成-1/电机-J3-1	218
+228	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1	219
+229	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/DM_4340_3D_1_1_1_1_4.stp-1	223
+230	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/G43_V1_1_3-230824_4.stp-1	226
+231	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4310_202409130001.stp-1	228
+232	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4340__3D_20240814_1_2_4.stp-1	224
+233	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-3	237
+234	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-5	238
+235	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-3	241
+236	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-4	234
+237	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-6	233
+238	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-1	225
+239	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-6	245
+240	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-7	239
+241	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-2	236
+242	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-2	242
+243	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-4	240
+244	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-1	231
+245	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-1	222
+246	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-3	229
+247	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/4040V300.stp-1	227
+248	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L4.stp-3	232
+249	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-4	230
+250	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-2	235
+251	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-2	220
+252	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-800.stp-5	221
+253	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/M2_5-L6.stp-4	244
+254	手臂关节组成-1/电机-J3-1/DM-J4340-2EC-V1.1_3d_20260325_1.stp-1/_M2_5-100001.stp-1	243
+255	手臂关节组成-1/circlips for shaft--type a large gb-2	246
+256	手臂关节组成-1/小臂关节转换-从动-1	251
+257	手臂关节组成-1/小臂关节转换-主动-1	250
+258	手臂关节组成-1/电机法兰-J3-1	247
+259	手臂关节组成-1/电机固定板J4-3	156
+260	手臂关节组成-1/hexagon socket head cap screws gb-1	252
+261	手臂关节组成-1/plain parallel keys-1	248
+262	手臂关节组成-1/hexagon socket head cap screws gb-10	253
+263	手臂关节组成-1/谐波减速器-J4-1	157
+264	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1	158
+265	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-2	174
+266	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-3	172
+267	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-6	177
+268	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-4	176
+269	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-1	173
+270	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-1	175
+271	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-2	169
+272	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-5	170
+273	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/镜向1_id198_x_t.step-1	185
+274	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_8__id173_x_t.step-1	178
+275	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_13__id168_x_t.step-1	191
+276	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_9__id163_x_t.step-1	202
+277	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/圆角3_id208_x_t.step-1	182
+278	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_12__id178_x_t.step-1	183
+279	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-1	198
+280	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id153_x_t.step-1	179
+281	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/圆角4_id188_x_t.step-1	200
+282	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id158_x_t.step-1	188
+283	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id148_x_t.step-1	192
+284	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id245_x_t.step-1	187
+285	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_10__id203_x_t.step-1	190
+286	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id235_x_t.step-1	186
+287	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id240_x_t.step-1	184
+288	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-2	196
+289	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id218_x_t.step-1	199
+290	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_11__id193_x_t.step-1	201
+291	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id250_x_t.step-1	171
+292	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id230_x_t.step-1	197
+293	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_14__id213_x_t.step-1	189
+294	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/阵列_圆周_2_7__id183_x_t.step-1	195
+295	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id118_x_t.step-1	181
+296	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id93_x_t.step-1	208
+297	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id63_x_t.step-1	215
+298	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id138_x_t.step-1	193
+299	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id113_x_t.step-1	205
+300	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id103_x_t.step-1	213
+301	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id133_x_t.step-1	194
+302	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id88_x_t.step-1	209
+303	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id128_x_t.step-1	180
+304	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id98_x_t.step-1	207
+305	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id78_x_t.step-1	211
+306	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id108_x_t.step-1	206
+307	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id83_x_t.step-1	210
+308	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id143_x_t.step-1	203
+309	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id123_x_t.step-1	204
+310	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id73_x_t.step-1	212
+311	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id68_x_t.step-1	214
+312	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-2	161
+313	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id23_x_t.step-1	167
+314	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id43_x_t.step-1	163
+315	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id58_x_t.step-1	217
+316	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id33_x_t.step-1	164
+317	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id18_x_t.step-1	165
+318	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id48_x_t.step-1	159
+319	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id28_x_t.step-1	162
+320	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id13_x_t.step-1	160
+321	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id53_x_t.step-1	216
+322	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id38_x_t.step-1	166
+323	手臂关节组成-1/谐波减速器-J4-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-1	168
+324	手臂关节组成-1/circlips for shaft--type a large gb-4	154
+325	手臂关节组成-1/hexagon socket head cap screws gb-15	254
+326	手臂关节组成-1/cross recessed pan head screws gb-2	255
+327	手臂关节组成-1/cross recessed pan head screws gb-9	256
+328	手臂关节组成-1/cross recessed pan head screws gb-12	142
+329	手臂关节组成-1/cross recessed pan head screws gb-11	141
+330	手臂关节组成-1/cross recessed pan head screws gb-7	138
+331	手臂关节组成-1/cross recessed pan head screws gb-6	137
+332	手臂关节组成-1/cross recessed pan head screws gb-10	140
+333	hexagon socket head cap screws gb-2	257
+334	小臂组成-1	259
+335	小臂组成-1/小臂-同步带侧-2	262
+336	小臂组成-1/小臂-同步带侧-1	260
+337	小臂组成-1/小臂固定板-J4-1	324
+338	小臂组成-1/电机固定板J5-1	261
+339	小臂组成-1/谐波减速器-J5-1	263
+340	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1	264
+341	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-2	280
+342	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-3	278
+343	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-6	283
+344	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-4	282
+345	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id270_x_t.step-1	279
+346	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-1	281
+347	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-2	275
+348	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id255_x_t.step-5	276
+349	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/镜向1_id198_x_t.step-1	291
+350	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_8__id173_x_t.step-1	284
+351	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_13__id168_x_t.step-1	297
+352	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_9__id163_x_t.step-1	308
+353	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/圆角3_id208_x_t.step-1	288
+354	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_12__id178_x_t.step-1	289
+355	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-1	304
+356	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id153_x_t.step-1	285
+357	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/圆角4_id188_x_t.step-1	306
+358	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id158_x_t.step-1	294
+359	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id148_x_t.step-1	298
+360	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id245_x_t.step-1	293
+361	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_10__id203_x_t.step-1	296
+362	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id235_x_t.step-1	292
+363	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id240_x_t.step-1	290
+364	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id223_x_t.step-2	302
+365	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id218_x_t.step-1	305
+366	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_11__id193_x_t.step-1	307
+367	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id250_x_t.step-1	277
+368	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id230_x_t.step-1	303
+369	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_14__id213_x_t.step-1	295
+370	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/阵列_圆周_2_7__id183_x_t.step-1	301
+371	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id118_x_t.step-1	287
+372	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id93_x_t.step-1	314
+373	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id63_x_t.step-1	321
+374	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id138_x_t.step-1	299
+375	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id113_x_t.step-1	311
+376	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id103_x_t.step-1	319
+377	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id133_x_t.step-1	300
+378	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id88_x_t.step-1	315
+379	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id128_x_t.step-1	286
+380	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id98_x_t.step-1	313
+381	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id78_x_t.step-1	317
+382	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id108_x_t.step-1	312
+383	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id83_x_t.step-1	316
+384	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id143_x_t.step-1	309
+385	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id123_x_t.step-1	310
+386	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id73_x_t.step-1	318
+387	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id68_x_t.step-1	320
+388	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-2	267
+389	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id23_x_t.step-1	273
+390	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id43_x_t.step-1	269
+391	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id58_x_t.step-1	323
+392	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id33_x_t.step-1	270
+393	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id18_x_t.step-1	271
+394	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id48_x_t.step-1	265
+395	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id28_x_t.step-1	268
+396	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id13_x_t.step-1	266
+397	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id53_x_t.step-1	322
+398	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id38_x_t.step-1	272
+399	小臂组成-1/谐波减速器-J5-1/MINIF11.step-1/MINIF11配42步进_id6_x_t.step-1	274
+400	cross recessed pan head screws gb-8	327
+401	deep groove ball bearings gb-3	135
+402	hexagon socket head cap screws gb-12	258
+403	deep groove ball bearings gb-5	406
+404	deep groove ball bearings gb-6	407
+405	大臂组成-1/cross recessed pan head screws gb-11	115
+406	大臂组成-1/cross recessed pan head screws gb-12	127
+407	大臂组成-1/cross recessed pan head screws gb-13	129
+408	大臂组成-1/cross recessed pan head screws gb-14	125
+409	大臂组成-1/cross recessed pan head screws gb-15	130
+410	大臂组成-1/cross recessed pan head screws gb-16	128
+411	大臂组成-1/cross recessed pan head screws gb-17	126
+412	大臂组成-1/cross recessed pan head screws gb-18	131
+413	大臂组成-1/cross recessed pan head screws gb-19	124
+414	大臂组成-1/cross recessed pan head screws gb-20	132
+415	大臂组成-1/cross recessed pan head screws gb-8	62
+416	大臂组成-1/cross recessed pan head screws gb-9	71
+417	大臂组成-1/大臂支撑杆-1	69
+418	大臂组成-1/大臂支撑杆-10	70
+419	大臂组成-1/大臂支撑杆-2	63
+420	大臂组成-1/大臂支撑杆-7	67
+421	大臂组成-1/大臂支撑杆-8	61
+422	大臂组成-1/大臂支撑杆-9	72

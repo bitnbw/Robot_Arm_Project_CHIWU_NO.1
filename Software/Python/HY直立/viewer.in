@@ -1,0 +1,127 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>池物一号 · HY 轨迹回放</title>
+<style>
+*{box-sizing:border-box}body{background:#edf2f6;color:#173247;font:14px/1.6 "Microsoft YaHei",sans-serif;margin:0}main{max-width:1450px;padding:24px 3vw;margin:auto}header,.row,.tabs,.control{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:27px;letter-spacing:.5px}h2{font-size:17px}small,footer,.muted{font-size:13px;color:#536c7e}button,select{border:1px solid #cfdae1;background:#fff;color:#193c52;border-radius:7px;padding:7px 12px;font:inherit;cursor:pointer}button:hover,select:hover{border-color:#049889}.on,#play{background:#0b625e;color:white;border-color:#0b625e}button:disabled{opacity:.4;cursor:default}strong{font-weight:600}.brand{color:#007c72;font-weight:bold;letter-spacing:2px;font-size:12px}.tabs{margin:17px 0 12px}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.box,.card{min-width:0;background:#fff;border-radius:15px;box-shadow:0 1px 3px #23394c0d;padding:16px 18px}.box{border:1px solid #dde6ed}.stack{display:grid;gap:12px;min-width:0;align-content:start}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.card{padding:12px 15px}.card b{display:block;font:600 26px/1.4 Consolas,monospace}.warn{color:#b64423}.good{color:#007467}.scene{position:relative;overflow:hidden;margin:10px 0;border-radius:12px;background:#f5f8fa;height:clamp(330px,43vh,495px)}#c,#over{display:block;width:100%;height:100%;position:absolute;inset:0}#c{cursor:grab;touch-action:none}#over{pointer-events:none}.flag{position:absolute;top:12px;left:14px;color:#375873;font-weight:600;pointer-events:none}.tip{position:absolute;bottom:9px;left:14px;background:#ffffffcf;padding:2px 5px;border-radius:4px;pointer-events:none}input{width:100%;accent-color:#087b70;cursor:pointer}#time{width:auto;flex:1;min-width:120px}#stamp{min-width:112px;font:15px Consolas,monospace}table{width:100%;border-collapse:collapse;font:15px/1.45 Consolas,monospace;margin-top:10px}td,th{text-align:right;border-bottom:1px solid #e7edf1;padding:7px 5px}th{font:12px "Microsoft YaHei",sans-serif;color:#49647a}td:first-child,th:first-child{text-align:left}tr:last-child td{border-bottom:none}.desc{border-radius:8px;padding:11px 14px;background:#e2f4f1;color:#12655c;margin-top:12px;min-height:67px}.hot{background:#fff1e6;color:#984315}.sub{margin:10px 0 0}#plot{width:100%;height:185px;display:block;cursor:crosshair}.legend{display:flex;gap:14px;flex-wrap:wrap;font:600 13px Consolas,monospace}.legend span{cursor:pointer}.mini button,select{font-size:13px;padding:5px 9px}.tabular{font-variant-numeric:tabular-nums}footer{margin-top:12px}#xyz{font:14px Consolas,monospace}.foot{border-top:1px solid #e2e9ed;margin-top:14px;padding-top:10px}#pick{background:#e9f6f4;color:#00766e}.ref{color:#9b451f}#metric{max-width:180px}#all{font-size:12px;color:#557289}
+@media(max-width:980px){.grid{grid-template-columns:1fr}main{padding:15px}.scene{height:400px}}
+@media(max-width:520px){.card{padding:9px}.card b{font-size:20px}.box{padding:12px}.scene{height:310px}#stamp{font-size:12px;min-width:85px}td,th{font-size:12px;padding:6px 2px}}
+</style></head><body><main>
+<header><div><div class="brand">池物一号　/　HY 06　　运动控制仿真</div><h1>直立麦克风 · 水平转向</h1></div><div class="muted">外圈侧接　·　1 kg 总负载　·　关节输出端</div></header>
+<div class="tabs" id="tabs"></div><div class="grid"><div class="stack">
+<section class="box">
+<div class="row"><h2 id="title"></h2><div class="control mini"><button id="reset">复位视图</button><button id="sing">末端特写</button></div></div>
+<div class="scene"><canvas id="c"></canvas><canvas id="over"></canvas><div class="flag" id="flag"></div><small class="tip" id="hint">拖动旋转 · 滚轮缩放 · 金点为假定收音正面</small></div>
+<div class="control"><button id="play">播放</button><input id="time" type="range" min="0" step="1" value="0" aria-label="时间"><span id="stamp"></span><select id="speed" aria-label="播放倍率"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+<div class="desc" id="desc"></div>
+<div class="row sub"><small>工具中心 XYZ · mm</small><span id="xyz"></span></div><div class="row sub"><small id="error"></small><small id="marg"></small></div>
+</section>
+<section class="box"><div class="row"><h2>J6 侧接方案</h2><small>外圈直径假设 120 mm</small></div><div class="sub">J6 输出参考盘 → 橙色短叉 → 刚性外环 → 弹性绳 → 麦克风</div><div class="muted">机身中点高于环面 41 mm。显示用理想刚体，未叠加弹性变形或线缆摆动。</div></section>
+</div>
+<div class="stack"><div class="stats"><div class="card"><small>全程 / s</small><b id="dur"></b></div><div class="card"><small>当前 κ</small><b id="cond"></b></div><div class="card"><small>当前 σmin</small><b id="sigma"></b></div></div>
+<section class="box"><div class="row"><h2>六轴状态</h2><small id="progress"></small></div>
+<table><thead><tr><th>轴</th><th>角度 °</th><th>速度 °/s</th><th>加速度 °/s²</th><th>力矩 N·m</th></tr></thead><tbody id="body"></tbody></table>
+<div class="foot muted">小力矩含理想惯性贡献。模型未计电机转子、摩擦、线束或传动效率。</div></section>
+<section class="box"><div class="row"><h2>时间曲线</h2><select id="metric" aria-label="曲线"><option value="8">关节速度 °/s</option><option value="26">输出力矩 N·m</option><option value="14">加速度 °/s²</option><option value="20">加加速度 °/s³</option><option value="2">关节角 °</option><option value="37">最小奇异值</option></select></div>
+<canvas id="plot"></canvas><div class="row"><div id="legend" class="legend"></div><button id="all">全部轴</button></div><div class="sub muted" id="note"></div></section>
+</div></div>
+<footer>回放按约 20 ms 取帧，蓝点为机身中点。详细结果见 1 ms 数据。显示使用 HY 简化三角面，连续干涉筛查独立完成。已加入侧接件概念外形，未包含最终夹具、实际限位和外部障碍物。仅用于离线仿真。</footer>
+</main>
+<script>
+const tracks=__DATA__,mesh=__INDEX__,best=__DEFAULTS__,limits=__LIMITS__;
+const $=id=>document.getElementById(id),decode=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0)),c=$('c'),over=$('over'),gl=c.getContext('webgl',{antialias:true,preserveDrawingBuffer:true});
+const names={cycle:'直立循环',pan:'水平扫转 ±45°',move:'保姿平移',lift:'竖直抬升',original:'原工位 ±20°',joint_pan:'反例 · 仅插补首尾'};
+const prose={cycle:'保姿平移往返 → 抬升 50 mm 往返 → 水平定点扫转并复位。全程机身朝上，XLR 朝下。',pan:'中心 R = 300，Z = 300 mm。绕竖直轴转过 90°，六轴协调补偿防震架侧接偏距。',move:'移动 151.83 mm，保持侧向收音面朝向 −60°，机身持续直立。',lift:'中心保持 R = 300 mm，Z 从 300 抬升到 350 mm。',original:'前一版 −30° 工位，水平左右各转 20°，所有关节保留至少 9.44°。',joint_pan:'仅插补首尾关节角，途中机身倾斜约 19.88°，中心漂移约 77.14 mm。不作为工作轨迹。'};
+let closeup=false;
+let key='cycle',mode='D',track,buf,idx=0,playing=false,last=null,now=0,yaw=-.39,pitch=.23,zoom=1,axis=-1;
+const cols=['#2163be','#cf4c29','#087b72','#9655bb','#ba7e07','#2786a3'];
+function fmt(x,n=2){return Math.abs(x)<.5*10**-n?(0).toFixed(n):x.toFixed(n)}
+function frame(i){return buf.subarray(i*170,(i+1)*170)}
+function makeButtons(id,obj,func,label,active){
+ let p=$(id);p.innerHTML='';
+ for(let [k,v] of Object.entries(obj)){let b=document.createElement('button');b.textContent=label(k,v);if(k===active)b.className='on';b.onclick=()=>func(k);p.append(b)}
+}
+function setTrack(k){
+ stop();key=k;track=tracks[key];buf=new Float32Array(decode(track.data).buffer);idx=0;
+ $('time').max=track.n-1;
+ makeButtons('tabs',names,k=>setTrack(k),(k,v)=>v,key);
+ $('dur').textContent=track.T.toFixed(2);
+ $('title').textContent=names[key];$('desc').textContent=prose[key];$('desc').className='desc'+(key==='joint_pan'?' hot':'');
+ paint()
+}
+let prog;
+if(gl){
+ prog=gl.createProgram();
+ function add(type,txt){let a=gl.createShader(type);gl.shaderSource(a,txt);gl.compileShader(a);if(!gl.getShaderParameter(a,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(a));gl.attachShader(prog,a)}
+ add(gl.VERTEX_SHADER,'attribute vec3 p,n;uniform mat4 model; uniform mat3 cam; uniform vec3 offset,sz; varying vec3 normal;void main(){vec3 x=cam*((model*vec4(p/32.,1.)).xyz-offset);normal=cam*mat3(model)*(n/32000.);gl_Position=vec4(sz*x,1.);}');
+ add(gl.FRAGMENT_SHADER,'precision mediump float;uniform vec3 col;varying vec3 normal;void main(){vec3 n=normalize(normal);if(n.z<0.)n=-n;float v=.58+.37*max(0.,dot(n,normalize(vec3(-.25,.65,.72))))+.12*abs(n.z);gl_FragColor=vec4(col*v,1.);}');
+ gl.linkProgram(prog);gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);gl.clearColor(.96,.975,.99,1);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,decode(__BODY__),gl.STATIC_DRAW);
+ for(let [n,x] of [['p',0],['n',6]]){let k=gl.getAttribLocation(prog,n);gl.enableVertexAttribArray(k);gl.vertexAttribPointer(k,3,gl.SHORT,false,12,x)}
+}else $('hint').textContent='当前环境使用轴线示意图 · 拖动旋转';
+function viewport(el){
+ const r=Math.min(devicePixelRatio,2),w=el.clientWidth,h=el.clientHeight;
+ if(el.width!==Math.round(w*r)||el.height!==Math.round(h*r)){el.width=Math.round(w*r);el.height=Math.round(h*r)}return [w,h,r]
+}
+function render(f){
+ let [W,H,r]=viewport(c);viewport(over);let u=Math.cos(yaw),v=Math.sin(yaw),s=Math.sin(pitch),z=Math.cos(pitch);
+ const sc=zoom*(closeup?Math.min(W/355,H/325):Math.min(W/710,H/730)),origin=closeup?[f[32],f[33],f[34]-32]:[76,-124,248],cam=[u,-v*s,v*z,v,u*s,-u*z,0,z,s];
+ if(gl){
+ const g=x=>gl.getUniformLocation(prog,x);
+ gl.viewport(0,0,c.width,c.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniformMatrix3fv(g('cam'),false,cam);gl.uniform3fv(g('offset'),origin);gl.uniform3f(g('sz'),2*sc/W,2*sc/H,-.0008);
+ const colors=[[.28,.38,.45],[.46,.57,.65],[.06,.62,.59],[.34,.47,.56],[.23,.56,.75],[.39,.46,.58],[1,.61,.17]];
+ let prev=-1,loc=g('model'),col=g('col');
+ for(let [id,k,st,n] of mesh){if(k!==prev){gl.uniformMatrix4fv(loc,false,f.subarray(58+16*k,74+16*k));prev=k}gl.uniform3fv(col,({910:[.99,.51,.08],911:[.105,.16,.21],912:[.12,.23,.31],913:[1,.79,.19],914:[.30,.38,.46],915:[.54,.62,.71],916:[.08,.55,.58]})[id]||colors[k]);gl.drawArrays(gl.TRIANGLES,st,n)}
+ }
+ const ctx=over.getContext('2d');ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,W,H);
+ function pt(p){let [x,y,a]=p.map((t,i)=>t-origin[i]);return [W/2+sc*(u*x+v*y),H/2-sc*(-v*s*x+u*s*y+z*a)]}
+ function line(points,width,col){ctx.strokeStyle=col;ctx.lineWidth=width;ctx.beginPath();points.forEach(p=>ctx.lineTo(...pt(p)));ctx.stroke()}
+ function dot(p,size,col){ctx.beginPath();ctx.arc(...pt(p),size,0,2*Math.PI);ctx.fillStyle=col;ctx.fill()}
+ if(!gl){let joints=Array.from({length:6},(_,i)=>f.slice(40+3*i,43+3*i));line(joints,9,'#177d83');line([joints[5],f.slice(32,35)],12,'#e3a13f');joints.forEach(p=>dot(p,7,'#314960'))}
+ let trail=Array.from({length:track.n},(_,i)=>frame(i).slice(32,35));line(trail,1.5,'#2673aa88');line(trail.slice(0,idx+1),2.5,'#1464a5');dot(f.slice(32,35),5,'white');dot(f.slice(32,35),3.3,'#1165a9');if(!gl){let p=f.slice(32,35),g=[0,1,2].map(i=>-f[58+6*16+8+i]);line([p.map((x,i)=>x-81*g[i]),p.map((x,i)=>x+81*g[i])],28,'#294c65');line([p.map((x,i)=>x-41*g[i]-54*f[58+6*16+i]),p.map((x,i)=>x-41*g[i]+54*f[58+6*16+i])],6,'#1d8684')}
+}
+
+function graph(){
+ const el=$('plot'),[w,h,r]=viewport(el),ctx=el.getContext('2d'),m=+$('metric').value;
+ ctx.setTransform(r,0,0,r,0,0);ctx.clearRect(0,0,w,h);
+ const list=m===37?[0]:axis<0?[0,1,2,3,4,5]:[axis];let high=0;
+ for(let i=0;i<track.n;i++)for(let k of list)high=Math.max(high,Math.abs(frame(i)[k+m]));
+ high=Math.max(high,1e-5)*1.08;
+ const X=t=>55+(w-73)*t/track.T,Y=x=>14+(h-44)*(1-x/high)/(m===37?1:2);
+ function line(p,col,width){ctx.strokeStyle=col;ctx.lineWidth=width;ctx.beginPath();for(let a of p)ctx.lineTo(...a);ctx.stroke()}
+ ctx.fillStyle='#63798d';ctx.font='11px Consolas';ctx.textAlign='right';
+ for(let i=0;i<=4;i++){let y=high*(1-i/(m===37?4:2));line([[X(0),Y(y)],[X(track.T),Y(y)]],i===2?'#bbcbd5':'#e2e9ef',1);ctx.fillText(fmt(y,high<.001?6:high<1?3:high<10?2:1),49,Y(y)+4)}
+ ctx.textAlign='center';for(let i=0;i<=4;i++){let t=i/4*track.T;ctx.fillText(t.toFixed(2)+'s',X(t),h-9)}
+ if(track.at>=0){ctx.setLineDash([4,3]);let x=X(frame(track.at)[0]);line([[x,7],[x,h-30]],'#ce522a',1.5);ctx.setLineDash([])}
+ for(let k of list)line(Array.from({length:track.n},(_,i)=>[X(frame(i)[0]),Y(frame(i)[k+m])]),cols[k],1.8);
+ let x=X(frame(idx)[0]);line([[x,6],[x,h-30]],'#123854',1.5);
+ for(let k of list){ctx.fillStyle=cols[k];ctx.beginPath();ctx.arc(x,Y(frame(idx)[k+m]),3,0,Math.PI*2);ctx.fill()}
+ $('legend').innerHTML=m===37?'σmin':cols.map((a,k)=>'<span onclick="axis=axis==='+k+'?-1:'+k+';graph()" style="color:'+a+';opacity:'+(axis===-1||axis===k?1:.4)+'">● J'+(k+1)+'</span>').join('');
+ $('note').textContent=(m===37?'特征长度 250 mm。':'点击轴名可单独查看，点击曲线可定位。')+(track.at>=0?'橙色虚线表示腕部奇异。':'');
+}
+function paint(){
+ const f=frame(idx);$('time').value=idx;$('stamp').textContent=fmt(f[0],3)+' / '+track.T.toFixed(2)+' s';
+ $('flag').textContent=key==='joint_pan'?'反例 · 非直立':'机身朝上　/　XLR 朝下';
+ $('progress').textContent='时间进度 '+fmt(f[1]*100,1)+'%';$('sigma').textContent=fmt(f[37],4);
+ $('cond').textContent=idx===track.at?'∞':fmt(f[38],f[38]>100?0:2);$('cond').className=f[38]>50?'warn':'good';
+ $('xyz').textContent=Array.from(f.slice(32,35),x=>fmt(x)).join(' / ');
+ $('error').textContent='收音方位 '+fmt(f[35])+'°　倾角 '+fmt(f[36],4)+'°';$('marg').textContent='最小关节余量 '+fmt(f[39],2)+'°';
+ if(key==='cycle'){
+ const j=[2.14,3.14,5.28,6.81,7.31,8.84,11.04,14.68,16.89].findIndex(x=>x>f[0]+.000001);
+ $('flag').textContent=(j+1)+'/9　'+['保姿平移','停留','返回','抬高','停留','下降','向左转','水平扫转','回到准备位'][j];
+ }
+ $('body').innerHTML=cols.map((a,i)=>'<tr><td style="color:'+a+'">J'+(i+1)+'</td>'+[2,8,14,26].map((k,m)=>'<td class="'+(m===1&&Math.abs(f[k+i])>.95*limits[0][i]?'warn':'')+'">'+fmt(f[k+i],k===26?4:2)+'</td>').join('')+'</tr>').join('');
+ render(f);graph()
+}
+let request=null;
+function stop(){playing=false;if(request)cancelAnimationFrame(request);$('play').textContent='播放';last=null}
+function tick(t){
+ if(!playing)return;if(last!==null)now+=(t-last)*.001*+$('speed').value;last=t;let old=idx;
+ while(idx<track.n-1&&frame(idx+1)[0]<=now)idx++;
+ if(idx!==old)paint();if(now>=track.T){idx=track.n-1;paint();stop()}else request=requestAnimationFrame(tick)
+}
+$('play').onclick=()=>{if(playing)return stop();if(idx===track.n-1){idx=0;paint()}playing=true;$('play').textContent='暂停';now=frame(idx)[0];request=requestAnimationFrame(tick)};
+$('time').oninput=()=>{stop();idx=+$('time').value;paint()};$('plot').onclick=e=>{stop();let t=track.T*(e.offsetX-55)/($('plot').clientWidth-73);idx=0;while(idx<track.n-1&&frame(idx)[0]<t)idx++;paint()};
+$('reset').onclick=()=>{yaw=-.39;pitch=.23;zoom=1;closeup=false;$('sing').textContent='末端特写';paint()};$('sing').onclick=()=>{closeup=!closeup;$('sing').textContent=closeup?'整机视图':'末端特写';zoom=1;paint()};$('metric').onchange=graph;$('all').onclick=()=>{axis=-1;graph()};
+c.onpointerdown=e=>c.setPointerCapture(e.pointerId);c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId)){yaw+=e.movementX*.009;pitch=Math.max(-1.5,Math.min(1.5,pitch+e.movementY*.009));render(frame(idx))}};
+c.onwheel=e=>{e.preventDefault();zoom=Math.min(5,Math.max(.4,zoom*Math.exp(-e.deltaY*.001)));render(frame(idx))};window.onresize=paint;
+setTrack(key,mode,true);document.body.dataset.ready='yes'
+</script></body></html>

@@ -1,0 +1,4 @@
+﻿material,density_kg_m3,E_MPa,poisson
+PMMA,1190,2770,0.35
+Steel,7800,210000,0.28
+Aluminum,2700,69000,0.33
